@@ -1,7 +1,6 @@
-================================================================================
+
          CCTV TRAFFIC ACCIDENT ANALYSIS USING DATA MINING
          ACCIDENT @ CVPR 2026 — Kaggle Competition Submission
-================================================================================
 
 Course    : Data Mining
 Program   : BS Data Science (BSCS 6th Semester)
